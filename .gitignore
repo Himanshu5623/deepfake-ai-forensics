@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+data/
+checkpoints/*.pt
+checkpoints/*.pth
+Antler_Akash_EV_Experience_Letter.*
